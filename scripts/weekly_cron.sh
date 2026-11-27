@@ -13,6 +13,15 @@ export NODE_PATH="/Users/zhr/.local/lib/node_modules"
 echo "=== تشغيل الفحص الأسبوعي التلقائي: $(date) ===" > "$REPORT_LOG"
 "$PYTHON" "$DIR/scripts/check_updates.py" >> "$REPORT_LOG" 2>&1 || true
 
+# تشغيل النسخ الاحتياطي التلقائي الأسبوعي لجميع بلاجنات ZHR إلى Google Drive
+echo "=== تشغيل النسخ الاحتياطي الأسبوعي إلى Google Drive: $(date) ===" >> "$REPORT_LOG"
+for sync_script in "$HOME/.gemini/config/plugins"/zhr-*/scripts/sync_to_gdrive.sh; do
+    if [ -x "$sync_script" ]; then
+        echo "▶ مزامنة: $(basename "$(dirname "$(dirname "$sync_script")")")" >> "$REPORT_LOG"
+        "$sync_script" >> "$REPORT_LOG" 2>&1 || true
+    fi
+done
+
 # Check if updates were detected in json
 if [ -f "$REPORT_JSON" ]; then
     UPDATES_COUNT=$("$PYTHON" -c "import json; d=json.load(open('$REPORT_JSON')); print(d.get('updates_count', 0))" 2>/dev/null || echo "0")
