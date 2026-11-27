@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg-stock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="pulse-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="shadow-stock" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#10b981" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bg-stock)" stroke="#065f46" stroke-width="2"/>
+  <!-- Outer Monitoring Ring -->
+  <circle cx="64" cy="64" r="38" fill="none" stroke="#047857" stroke-width="3" stroke-dasharray="6,4"/>
+  <!-- Medical / Diagnostics Cross -->
+  <g filter="url(#shadow-stock)">
+    <rect x="54" y="32" width="20" height="64" rx="6" fill="url(#pulse-grad)"/>
+    <rect x="32" y="54" width="64" height="20" rx="6" fill="url(#pulse-grad)"/>
+  </g>
+  <!-- ECG / Pulse Line Through Center -->
+  <path d="M 30 64 L 46 64 L 54 48 L 64 80 L 74 54 L 82 64 L 98 64" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,150 @@
+{
+  "name": "ZHR Motion-Stock-Manager Registry",
+  "last_updated": "2026-11-25",
+  "tools": [
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "category": "React-based Video Engine",
+      "type": "npm",
+      "package": "@remotion/cli",
+      "installed_version": "4.0.547",
+      "repo": "https://github.com/remotion-dev/remotion",
+      "command": "remotion",
+      "update_cmd": "npm install -g --force @remotion/cli@latest",
+      "status": "active"
+    },
+    {
+      "id": "hyperframes",
+      "name": "Hyperframes (HeyGen)",
+      "category": "HTML/GSAP Video Engine for AI Agents",
+      "type": "npm",
+      "package": "hyperframes",
+      "installed_version": "0.9.92",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "command": "hyperframes",
+      "update_cmd": "npm install -g hyperframes@latest",
+      "status": "active"
+    },
+    {
+      "id": "auto-editor",
+      "name": "auto-editor",
+      "category": "Audio/Video Silence & Jumpcut Automation",
+      "type": "pypi",
+      "package": "auto-editor",
+      "installed_version": "29.3.1",
+      "repo": "https://github.com/WyattBlue/auto-editor",
+      "command": "auto-editor",
+      "update_cmd": "pip3 install --upgrade auto-editor",
+      "status": "active"
+    },
+    {
+      "id": "three",
+      "name": "Three.js",
+      "category": "3D Web Graphics & Voxel Engine",
+      "type": "npm",
+      "package": "three",
+      "installed_version": "0.187.0",
+      "repo": "https://github.com/mrdoob/three.js",
+      "command": "node -e \"require('three')\"",
+      "update_cmd": "npm install -g three@latest",
+      "status": "active"
+    },
+    {
+      "id": "gsap",
+      "name": "GSAP (GreenSock)",
+      "category": "High-Performance Motion & SVG Animation",
+      "type": "npm",
+      "package": "gsap",
+      "installed_version": "3.15.1",
+      "repo": "https://github.com/greensock/GSAP",
+      "command": "node -e \"require('gsap')\"",
+      "update_cmd": "npm install -g gsap@latest",
+      "status": "active"
+    },
+    {
+      "id": "roughjs",
+      "name": "Rough.js",
+      "category": "Hand-Drawn & Sketchy Canvas/SVG Graphics",
+      "type": "npm",
+      "package": "roughjs",
+      "installed_version": "4.6.6",
+      "repo": "https://github.com/rough-stuff/rough",
+      "command": "node -e \"require('roughjs')\"",
+      "update_cmd": "npm install -g roughjs@latest",
+      "status": "active"
+    },
+    {
+      "id": "animejs",
+      "name": "Anime.js",
+      "category": "Fast Lightweight JS Animation Engine",
+      "type": "npm",
+      "package": "animejs",
+      "installed_version": "4.5.0",
+      "repo": "https://github.com/juliangarnier/anime",
+      "command": "node -e \"require('animejs')\"",
+      "update_cmd": "npm install -g animejs@latest",
+      "status": "active"
+    },
+    {
+      "id": "mojs",
+      "name": "Mo.js",
+      "category": "Motion Graphics Toolbelt for Web",
+      "type": "npm",
+      "package": "@mojs/core",
+      "installed_version": "1.7.1",
+      "repo": "https://github.com/mojs/mojs",
+      "command": "npm list -g @mojs/core",
+      "update_cmd": "npm install -g @mojs/core@latest",
+      "status": "active"
+    },
+    {
+      "id": "motion-canvas",
+      "name": "Motion Canvas",
+      "category": "Programmatic TypeScript Motion Graphics",
+      "type": "npm",
+      "package": "@motion-canvas/core",
+      "installed_version": "3.17.2",
+      "repo": "https://github.com/motion-canvas/motion-canvas",
+      "command": "npm list -g @motion-canvas/core",
+      "update_cmd": "npm install -g @motion-canvas/core@latest @motion-canvas/2d@latest",
+      "status": "active"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg & FFprobe",
+      "category": "Core Media & Video Pipeline",
+      "type": "binary",
+      "package": "ffmpeg",
+      "installed_version": "7.1",
+      "repo": "https://ffmpeg.org/",
+      "command": "/Users/zhr/.gemini/antigravity/bin/ffmpeg -version",
+      "update_cmd": "static_binary_managed",
+      "status": "active"
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX / Apple Silicon MLX Whisper",
+      "category": "Speech-to-Text & Word-Level Timestamps",
+      "type": "pypi_special",
+      "package": "whisperx",
+      "installed_version": "mlx-whisper 0.4.3 / openai-whisper 20250625",
+      "repo": "https://github.com/m-bain/whisperX",
+      "command": "python3 -c \"import whisper, mlx_whisper; print('OK')\"",
+      "update_cmd": "pip3 install --upgrade mlx-whisper openai-whisper",
+      "status": "apple_silicon_native_alternative"
+    },
+    {
+      "id": "manim",
+      "name": "Manim Community",
+      "category": "Mathematical Animation Engine",
+      "type": "pypi_special",
+      "package": "manim",
+      "installed_version": "not_installed (needs system Cairo & Pango)",
+      "repo": "https://github.com/ManimCommunity/manim",
+      "command": "manim --version",
+      "update_cmd": "pip3 install manim",
+      "status": "pending_system_dependencies"
+    }
+  ]
+}

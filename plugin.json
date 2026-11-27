@@ -1,0 +1,14 @@
+{
+  "name": "zhr-motion-stock-manager",
+  "displayName": "ZHR Motion-Stock-Manager PlugIn",
+  "description": "نظام الإدارة المركزي، الفحص الدوري والتحديث الأسبوعي لكافة أدوات ومحركات الموشن جرافيك والمونتاج (Remotion, Hyperframes, Three.js, GSAP, auto-editor, Rough.js, Anime.js, Mo.js, Motion-Canvas, FFmpeg, Whisper). يراقب التحديثات عبر API ويضمن استقرار السكلات وسلامة بيئة العمل.",
+  "version": "1.0.0",
+  "author": "ZHR",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/remotion-dev/remotion",
+  "suggestedPrompts": [
+    "شغّل فحص الدكتور الشامل لأدوات الموشن (Motion Doctor)",
+    "افحص تحديثات أدوات الموشن جرافيك (Check Motion Tools Updates)",
+    "تأكد من جاهزية أدوات ومحركات الموشن في بيئة العمل"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "timestamp": "2026-11-25T06:17:37.583870",
+  "total_tools": 12,
+  "updates_count": 0,
+  "updates": [],
+  "items": [
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "type": "npm",
+      "package": "@remotion/cli",
+      "current_version": "4.0.547",
+      "latest_version": "4.0.547",
+      "has_update": false,
+      "update_cmd": "npm install -g --force @remotion/cli@latest",
+      "note": ""
+    },
+    {
+      "id": "hyperframes",
+      "name": "Hyperframes (HeyGen)",
+      "type": "npm",
+      "package": "hyperframes",
+      "current_version": "0.9.92",
+      "latest_version": "0.9.92",
+      "has_update": false,
+      "update_cmd": "npm install -g hyperframes@latest",
+      "note": ""
+    },
+    {
+      "id": "auto-editor",
+      "name": "auto-editor",
+      "type": "pypi",
+      "package": "auto-editor",
+      "current_version": "29.3.1",
+      "latest_version": "29.3.1",
+      "has_update": false,
+      "update_cmd": "pip3 install --upgrade auto-editor",
+      "note": ""
+    },
+    {
+      "id": "three",
+      "name": "Three.js",
+      "type": "npm",
+      "package": "three",
+      "current_version": "0.187.0",
+      "latest_version": "0.187.0",
+      "has_update": false,
+      "update_cmd": "npm install -g three@latest",
+      "note": ""
+    },
+    {
+      "id": "gsap",
+      "name": "GSAP (GreenSock)",
+      "type": "npm",
+      "package": "gsap",
+      "current_version": "3.15.1",
+      "latest_version": "3.15.1",
+      "has_update": false,
+      "update_cmd": "npm install -g gsap@latest",
+      "note": ""
+    },
+    {
+      "id": "roughjs",
+      "name": "Rough.js",
+      "type": "npm",
+      "package": "roughjs",
+      "current_version": "4.6.6",
+      "latest_version": "4.6.6",
+      "has_update": false,
+      "update_cmd": "npm install -g roughjs@latest",
+      "note": ""
+    },
+    {
+      "id": "animejs",
+      "name": "Anime.js",
+      "type": "npm",
+      "package": "animejs",
+      "current_version": "4.5.0",
+      "latest_version": "4.5.0",
+      "has_update": false,
+      "update_cmd": "npm install -g animejs@latest",
+      "note": ""
+    },
+    {
+      "id": "mojs",
+      "name": "Mo.js",
+      "type": "npm",
+      "package": "@mojs/core",
+      "current_version": "1.7.1",
+      "latest_version": "1.7.1",
+      "has_update": false,
+      "update_cmd": "npm install -g @mojs/core@latest",
+      "note": ""
+    },
+    {
+      "id": "motion-canvas",
+      "name": "Motion Canvas",
+      "type": "npm",
+      "package": "@motion-canvas/core",
+      "current_version": "3.17.2",
+      "latest_version": "3.17.2",
+      "has_update": false,
+      "update_cmd": "npm install -g @motion-canvas/core@latest @motion-canvas/2d@latest",
+      "note": ""
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg & FFprobe",
+      "type": "binary",
+      "package": "ffmpeg",
+      "current_version": "7.1",
+      "latest_version": "7.1",
+      "has_update": false,
+      "update_cmd": "static_binary_managed",
+      "note": "مُدار مركزياً في Antigravity Bin"
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX / Apple Silicon MLX Whisper",
+      "type": "pypi_special",
+      "package": "whisperx",
+      "current_version": "mlx-whisper 0.4.3 / openai-whisper 20250625",
+      "latest_version": "v3.8.6 (ملاحظة: ctranslate2 تتطلب Python <3.14)",
+      "has_update": false,
+      "update_cmd": "pip3 install --upgrade mlx-whisper openai-whisper",
+      "note": "نظامك يستخدم MLX-Whisper المسرّع لعتاد أبل"
+    },
+    {
+      "id": "manim",
+      "name": "Manim Community",
+      "type": "pypi_special",
+      "package": "manim",
+      "current_version": "not_installed (needs system Cairo & Pango)",
+      "latest_version": "v0.22.1",
+      "has_update": false,
+      "update_cmd": "pip3 install manim",
+      "note": "تتطلب تثبيت مكتبات النظام Cairo و Pango أولاً"
+    }
+  ]
+}
