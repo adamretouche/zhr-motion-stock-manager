@@ -22,6 +22,10 @@ for sync_script in "$HOME/.gemini/config/plugins"/zhr-*/scripts/sync_to_gdrive.s
     fi
 done
 
+# تشغيل التنظيف الأسبوعي التلقائي لتفريغ المساحة (مع الحفاظ الكامل على مجلد التنزيلات)
+echo "=== تشغيل التنظيف الأسبوعي وتفريغ المساحة: $(date) ===" >> "$REPORT_LOG"
+"$DIR/scripts/cleanup_system.sh" >> "$REPORT_LOG" 2>&1 || true
+
 # Check if updates were detected in json
 if [ -f "$REPORT_JSON" ]; then
     UPDATES_COUNT=$("$PYTHON" -c "import json; d=json.load(open('$REPORT_JSON')); print(d.get('updates_count', 0))" 2>/dev/null || echo "0")
