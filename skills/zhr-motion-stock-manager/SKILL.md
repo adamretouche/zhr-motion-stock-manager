@@ -60,3 +60,9 @@ bash "/Users/zhr/.gemini/config/plugins/zhr-motion-stock-manager/scripts/update_
 - عند رغبة المستخدم في قص صمت فيديو أو بودكاست، استخدم `auto-editor` مباشرة عبر الأمر:
   `auto-editor "input.mp4" --margin 0.2s -o "output.mp4"`
 - مكتبات الويب (`three`, `gsap`, `roughjs`, `animejs`) متاحة ومربوطة مباشرة في بيئة النظام عبر `export NODE_PATH="$HOME/.local/lib/node_modules"`.
+
+---
+
+## 📋 التعريف والواجبات والـ Pipeline
+- **الوظيفة:** الإدارة المركزية وفحص وتحديث أدوات ومحركات الموشن جرافيك (Remotion, FFmpeg, Whisper).
+- **الـ Pipeline:** 1. تشغيل الفحص الدوري (`doctor.py`) ← 2. رصد التحديثات الآمنة ← 3. التحقق من توافق البيئة ← 4. تقرير الجاهزية.

@@ -1,17 +1,16 @@
 {
-  "timestamp": "2026-11-25T06:17:37.583870",
+  "timestamp": "2026-12-08T13:53:36.166626",
   "total_tools": 12,
-  "updates_count": 0,
-  "updates": [],
-  "items": [
+  "updates_count": 4,
+  "updates": [
     {
       "id": "remotion",
       "name": "Remotion",
       "type": "npm",
       "package": "@remotion/cli",
       "current_version": "4.0.547",
-      "latest_version": "4.0.547",
-      "has_update": false,
+      "latest_version": "4.0.549",
+      "has_update": true,
       "update_cmd": "npm install -g --force @remotion/cli@latest",
       "note": ""
     },
@@ -21,8 +20,8 @@
       "type": "npm",
       "package": "hyperframes",
       "current_version": "0.9.92",
-      "latest_version": "0.9.92",
-      "has_update": false,
+      "latest_version": "0.10.23",
+      "has_update": true,
       "update_cmd": "npm install -g hyperframes@latest",
       "note": ""
     },
@@ -32,8 +31,54 @@
       "type": "pypi",
       "package": "auto-editor",
       "current_version": "29.3.1",
-      "latest_version": "29.3.1",
-      "has_update": false,
+      "latest_version": "31.12.0",
+      "has_update": true,
+      "update_cmd": "pip3 install --upgrade auto-editor",
+      "note": ""
+    },
+    {
+      "id": "animejs",
+      "name": "Anime.js",
+      "type": "npm",
+      "package": "animejs",
+      "current_version": "4.5.0",
+      "latest_version": "5.0.0",
+      "has_update": true,
+      "update_cmd": "npm install -g animejs@latest",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "type": "npm",
+      "package": "@remotion/cli",
+      "current_version": "4.0.547",
+      "latest_version": "4.0.549",
+      "has_update": true,
+      "update_cmd": "npm install -g --force @remotion/cli@latest",
+      "note": ""
+    },
+    {
+      "id": "hyperframes",
+      "name": "Hyperframes (HeyGen)",
+      "type": "npm",
+      "package": "hyperframes",
+      "current_version": "0.9.92",
+      "latest_version": "0.10.23",
+      "has_update": true,
+      "update_cmd": "npm install -g hyperframes@latest",
+      "note": ""
+    },
+    {
+      "id": "auto-editor",
+      "name": "auto-editor",
+      "type": "pypi",
+      "package": "auto-editor",
+      "current_version": "29.3.1",
+      "latest_version": "31.12.0",
+      "has_update": true,
       "update_cmd": "pip3 install --upgrade auto-editor",
       "note": ""
     },
@@ -76,8 +121,8 @@
       "type": "npm",
       "package": "animejs",
       "current_version": "4.5.0",
-      "latest_version": "4.5.0",
-      "has_update": false,
+      "latest_version": "5.0.0",
+      "has_update": true,
       "update_cmd": "npm install -g animejs@latest",
       "note": ""
     },
