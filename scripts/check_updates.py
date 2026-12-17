@@ -45,6 +45,13 @@ def get_latest_pypi(package_name):
         return data["info"]["version"]
     return None
 
+def get_latest_github_commit(repo_slug):
+    data = fetch_json(f"https://api.github.com/repos/{repo_slug}/commits/main")
+    if data and "sha" in data:
+        return data["sha"][:7]
+    return None
+
+
 def check_all_tools(verbose=True):
     if not os.path.exists(REGISTRY_FILE):
         print(f"{RED}Error: Registry file not found at {REGISTRY_FILE}{RESET}")
@@ -93,6 +100,11 @@ def check_all_tools(verbose=True):
         elif t_type == "binary":
             latest = current
             note = "مُدار مركزياً في Antigravity Bin"
+        elif t_type == "github_repo":
+            latest = get_latest_github_commit(pkg)
+            if latest and latest != current:
+                has_update = True
+            note = "مراقبة تحديثات مستودع GitHub المرجعي"
 
         item = {
             "id": t_id,

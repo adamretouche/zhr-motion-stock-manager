@@ -22,6 +22,15 @@ for sync_script in "$HOME/.gemini/config/plugins"/zhr-*/scripts/sync_to_gdrive.s
     fi
 done
 
+# تشغيل النسخ الاحتياطي الأسبوعي إلى GitHub للبلاجنات المرتبطة
+echo "=== تشغيل النسخ الاحتياطي الأسبوعي إلى GitHub: $(date) ===" >> "$REPORT_LOG"
+for gh_backup in "$HOME/.gemini/config/plugins"/*/scripts/backup_to_github.sh; do
+    if [ -x "$gh_backup" ]; then
+        echo "▶ GitHub Backup: $(basename "$(dirname "$(dirname "$gh_backup")")")" >> "$REPORT_LOG"
+        "$gh_backup" >> "$REPORT_LOG" 2>&1 || true
+    fi
+done
+
 # تشغيل التنظيف الأسبوعي التلقائي لتفريغ المساحة (مع الحفاظ الكامل على مجلد التنزيلات)
 echo "=== تشغيل التنظيف الأسبوعي وتفريغ المساحة: $(date) ===" >> "$REPORT_LOG"
 "$DIR/scripts/cleanup_system.sh" >> "$REPORT_LOG" 2>&1 || true

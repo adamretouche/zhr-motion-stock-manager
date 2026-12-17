@@ -145,6 +145,18 @@
       "command": "manim --version",
       "update_cmd": "pip3 install manim",
       "status": "pending_system_dependencies"
+    },
+    {
+      "id": "claude-animation-skills",
+      "name": "Claude Animation Skills (Zach Style Source)",
+      "category": "Programmatic Motion & Animation Templates",
+      "type": "github_repo",
+      "package": "artemnovitckii/claude-animation-skills",
+      "installed_version": "e225238",
+      "repo": "https://github.com/artemnovitckii/claude-animation-skills",
+      "command": "curl -s https://api.github.com/repos/artemnovitckii/claude-animation-skills/commits/main",
+      "update_cmd": "راجع التغييرات في https://github.com/artemnovitckii/claude-animation-skills/commits/main وحدّث zach-style-plugin عند الحاجة",
+      "status": "active"
     }
   ]
 }

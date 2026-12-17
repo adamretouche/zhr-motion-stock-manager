@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T13:53:36.166626",
-  "total_tools": 12,
+  "timestamp": "2026-12-17T21:52:44.829021",
+  "total_tools": 13,
   "updates_count": 4,
   "updates": [
     {
@@ -9,7 +9,7 @@
       "type": "npm",
       "package": "@remotion/cli",
       "current_version": "4.0.547",
-      "latest_version": "4.0.549",
+      "latest_version": "4.0.550",
       "has_update": true,
       "update_cmd": "npm install -g --force @remotion/cli@latest",
       "note": ""
@@ -20,7 +20,7 @@
       "type": "npm",
       "package": "hyperframes",
       "current_version": "0.9.92",
-      "latest_version": "0.10.23",
+      "latest_version": "0.10.46",
       "has_update": true,
       "update_cmd": "npm install -g hyperframes@latest",
       "note": ""
@@ -42,7 +42,7 @@
       "type": "npm",
       "package": "animejs",
       "current_version": "4.5.0",
-      "latest_version": "5.0.0",
+      "latest_version": "5.1.0",
       "has_update": true,
       "update_cmd": "npm install -g animejs@latest",
       "note": ""
@@ -55,7 +55,7 @@
       "type": "npm",
       "package": "@remotion/cli",
       "current_version": "4.0.547",
-      "latest_version": "4.0.549",
+      "latest_version": "4.0.550",
       "has_update": true,
       "update_cmd": "npm install -g --force @remotion/cli@latest",
       "note": ""
@@ -66,7 +66,7 @@
       "type": "npm",
       "package": "hyperframes",
       "current_version": "0.9.92",
-      "latest_version": "0.10.23",
+      "latest_version": "0.10.46",
       "has_update": true,
       "update_cmd": "npm install -g hyperframes@latest",
       "note": ""
@@ -121,7 +121,7 @@
       "type": "npm",
       "package": "animejs",
       "current_version": "4.5.0",
-      "latest_version": "5.0.0",
+      "latest_version": "5.1.0",
       "has_update": true,
       "update_cmd": "npm install -g animejs@latest",
       "note": ""
@@ -180,6 +180,17 @@
       "has_update": false,
       "update_cmd": "pip3 install manim",
       "note": "تتطلب تثبيت مكتبات النظام Cairo و Pango أولاً"
+    },
+    {
+      "id": "claude-animation-skills",
+      "name": "Claude Animation Skills (Zach Style Source)",
+      "type": "github_repo",
+      "package": "artemnovitckii/claude-animation-skills",
+      "current_version": "e225238",
+      "latest_version": "e225238",
+      "has_update": false,
+      "update_cmd": "راجع التغييرات في https://github.com/artemnovitckii/claude-animation-skills/commits/main وحدّث zach-style-plugin عند الحاجة",
+      "note": "مراقبة تحديثات مستودع GitHub المرجعي"
     }
   ]
 }

@@ -7,8 +7,6 @@
   "logo": "assets/logo.svg",
   "homepage": "https://github.com/remotion-dev/remotion",
   "suggestedPrompts": [
-    "شغّل فحص الدكتور الشامل لأدوات الموشن (Motion Doctor)",
-    "افحص تحديثات أدوات الموشن جرافيك (Check Motion Tools Updates)",
-    "تأكد من جاهزية أدوات ومحركات الموشن في بيئة العمل"
+    "افحص جاهزية وتحديثات جميع أدوات ومحركات الموشن جرافيك (Motion Doctor)"
   ]
 }
